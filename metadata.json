@@ -1,0 +1,6 @@
+{
+  "name": "Avaliação de Química — Funções Inorgânicas",
+  "description": "Avaliação interativa de Química para o Ensino Médio sobre Funções Inorgânicas (Ácidos, Bases, Sais, Óxidos, Nomenclatura, pH e Neutralização) — EEEM Dr. Silva Mello.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
